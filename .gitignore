@@ -1,0 +1,4 @@
+*.wav
+*.bin
+mixctl_arm
+__pycache__/
